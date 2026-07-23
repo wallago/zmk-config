@@ -59,16 +59,16 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1776734388,
-        "narHash": "sha256-vl3dkhlE5gzsItuHoEMVe+DlonsK+0836LIRDnm6MXQ=",
+        "lastModified": 1784707089,
+        "narHash": "sha256-2V/6imsUgB7mPZlHY54oeVBRDoZbPKnvzwkAHUSSufk=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "10e7ad5bbcb421fe07e3a4ad53a634b0cd57ffac",
+        "rev": "b3fe9581c9061c749abef42b6d4ee7b7c05c33fa",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "nixos-25.11",
+        "ref": "nixos-26.05",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -229,11 +229,11 @@
     "zephyr": {
       "flake": false,
       "locked": {
-        "lastModified": 1773992708,
-        "narHash": "sha256-SWB1dZ8hnF87oufDRhs37TQ47/7yn7qj/UJKeSXboZI=",
+        "lastModified": 1782679961,
+        "narHash": "sha256-z51EziE+xyyDbJQPJocrjKdELQN9PKpJDObOykoPNjc=",
         "owner": "zmkfirmware",
         "repo": "zephyr",
-        "rev": "58a5874a446ace2893a196848282d271a551e512",
+        "rev": "9df4b12b5af3438a8b9d7a33780dc3b3b2f516c1",
         "type": "github"
       },
       "original": {
