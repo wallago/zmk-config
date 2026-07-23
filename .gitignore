@@ -4,3 +4,6 @@ modules/
 zephyr/
 zmk/
 nice-view-gem/
+
+.direnv/
+.envrc
